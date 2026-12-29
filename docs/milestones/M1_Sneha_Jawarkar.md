@@ -14,7 +14,7 @@ Many farmers do not get a good price for their crops because they sell their pro
 
 ### 3. Our Selected Idea
 
-We selected FarmLink as our project idea. In this website, farmers can add details of the products they want to sell. Buyers can see the products and their prices, and contact the farmers. We will confirm the final features with our project guide.
+We selected FarmLink as our project idea. In this website, farmers can add details of the products they want to sell. Buyers can see the products and their prices, and contact the farmers. 
 
 ### 4. Goals of FarmLink
 
@@ -44,10 +44,10 @@ FarmLink will show the products added by farmers. Each product can have its name
 
 ### 8. My Work in This Milestone
 
-- **My contribution area:** [Write the work you actually did]
-- **Hours spent:** [Write your actual hours]
-- **Tasks completed:** [Write what you personally completed]
+- **My contribution area:** Research and requirement collection.
+- **Hours spent:** 3 hours
+- **Tasks completed:** Collected information about farmers and buyers.
 
 ### 9. Conclusion
 
-FarmLink is planned to help farmers and buyers connect through a website. It can make it easier for buyers to find farm products and for farmers to show what they want to sell.
+FarmLink is planned to help farmers and buyers connect through a website. It can make it easier for buyers to find farm products.
